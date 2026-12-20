@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 364" font-family="Arial,sans-serif">
+<defs>
+<radialGradient id="bg" cx=".8" cy=".55" r=".55"><stop stop-color="#323058"/><stop offset="1" stop-color="#0c1420"/></radialGradient>
+<linearGradient id="lime" x2="1" y2="1"><stop stop-color="#ecffbf"/><stop offset="1" stop-color="#a0ed38"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#b4affe" opacity=".32"/></pattern>
+<path id="tile" d="M-137 -10L-18 -70Q0 -79 18 -70L137 -10Q157 0 137 10L18 70Q0 79 -18 70L-137 10Q-157 0 -137 -10"/>
+<style>@media(prefers-reduced-motion:no-preference){.float{animation:rise 4s ease-in-out infinite alternate}.orbit{animation:dash 24s linear infinite}@keyframes rise{to{transform:translateY(-15px)}}@keyframes dash{to{stroke-dashoffset:-240}}}</style>
+</defs>
+<rect width="1080" height="364" fill="url(#bg)" rx="26"/>
+<rect x="600" y="14" width="462" height="336" fill="url(#dots)"/>
+<circle cx="61" cy="66" r="7" fill="#cbff70"/><text x="82" y="73" font-size="19" letter-spacing="3" fill="#cbff70">AVAILABLE FOR WORK</text>
+<text x="48" y="169" fill="#f6f8ff" font-weight="bold" font-size="82" letter-spacing="-4">Sarfaraz Alam<tspan fill="#cbff70">.</tspan></text>
+<text x="54" y="222" font-size="32" fill="#ccbefd">Cross-platform app developer</text>
+<text x="55" y="304" font-family="monospace" fill="#e5edff" font-size="21">Android   /   iOS   /   Web</text>
+<g transform="translate(838 187)">
+<ellipse class="orbit" rx="221" ry="117" transform="rotate(-31)" fill="none" stroke="#b9b2f8" stroke-dasharray="3 9" stroke-width="2"/>
+<circle cx="174" cy="-134" r="8" fill="#cbff70"/><circle cx="-178" cy="130" r="7" fill="#ae99ff"/>
+<use href="#tile" y="77" fill="#5843a5"/><use href="#tile" y="64" fill="#a794ff" stroke="#dfdaff" stroke-width="2"/>
+<use href="#tile" y="14" fill="#121e35" stroke="#8778db" stroke-width="2"/><use href="#tile" fill="#283554" stroke="#d7deff" stroke-width="2"/>
+<g class="float">
+<use href="#tile" y="-48" fill="#73a932"/><use href="#tile" y="-62" fill="url(#lime)" stroke="#edffd0" stroke-width="2"/>
+<path d="M-38 -83L-78 -62L-38 -41M38 -83L78 -62L38 -41M18 -94L-18 -30" fill="none" stroke="#12202a" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+</g></g></svg>
