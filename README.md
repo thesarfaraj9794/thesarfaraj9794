@@ -1,164 +1,94 @@
-<div align="center">
+<img src="./assets/hero.svg" width="100%" alt="Sarfaraz Alam — Cross-platform app developer for Android, iOS and the web. Available for work." />
 
-<img src="./assets/header.svg" width="100%" alt="Sarfaraz Alam — Cross-Platform App Developer"/>
+<p align="center">
+  <a href="mailto:sarfarajbabu748@gmail.com"><b>Email me</b></a> ·
+  <a href="https://www.linkedin.com/in/sarfaraj-alam-536b51291/">LinkedIn</a> ·
+  <a href="https://pub.dev/packages/taplatch">TapLatch on pub.dev</a> ·
+  <a href="./docs/">3D portfolio source</a>
+</p>
 
-<br/>
+I'm **Sarfaraz**, an app developer based in India. I build mobile and web products, from offline study tools to healthcare marketplaces. I work on the interface, connect the APIs, test the flows and ship the app.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=800&color=F472B6&center=true&vCenter=true&width=800&lines=I+build+apps+for+Android+%2B+iOS+%2B+Web;Flutter+%26+Dart+%E2%80%94+pixel-perfect+UI;React+Native+%2B+Next.js+%E2%80%94+every+screen;Firebase+%C2%B7+Supabase+%C2%B7+Cloudinary;From+Postman+tests+to+live+on+GoDaddy+%F0%9F%9A%80" alt="typing"/>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/sarfaraj-alam-536b51291/"><img src="https://img.shields.io/badge/LinkedIn-1A0B3B?style=for-the-badge&logo=linkedin&logoColor=F472B6"/></a>
-<a href="mailto:sarfarajbabu748@gmail.com"><img src="https://img.shields.io/badge/Hire%20Me-1A0B3B?style=for-the-badge&logo=gmail&logoColor=FBBF24"/></a>
-<a href="https://pub.dev/packages/taplatch"><img src="https://img.shields.io/badge/pub.dev-1A0B3B?style=for-the-badge&logo=dart&logoColor=A78BFA"/></a>
-<img src="https://komarev.com/ghpvc/?username=thesarfaraj9794&label=VISITORS&color=7C3AED&style=for-the-badge"/>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-## 👨‍💻 About Me
-
-```dart
-class SarfarazAlam extends Developer {
-  final role      = 'Cross-Platform App Developer';
-  final location  = 'India 🇮🇳';
-  final platforms = ['Android', 'iOS', 'Web'];
-
-  final frontend  = ['Flutter', 'Dart', 'React Native', 'Next.js'];
-  final backend   = ['Firebase', 'Supabase', 'Cloud Functions', 'Cloudinary'];
-  final apis      = ['REST APIs', 'Postman Testing', 'Third-party Integrations'];
-  final shipping  = ['Firebase Hosting', 'GoDaddy Domains', 'Play Store', 'App Store'];
-
-  String get motto => 'Idea ➜ Design ➜ Code ➜ Test ➜ Live 🚀';
-}
-```
-
-<img src="./assets/divider.svg" width="100%"/>
-
-## ⚙️ How I Ship a Product
-
-<div align="center">
-<img src="./assets/workflow.svg" width="100%" alt="Design → Build → Integrate & Test → Deploy"/>
-</div>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-## 🧰 Tech Arsenal
-
-<div align="center">
-<img src="./assets/skills.svg" width="100%" alt="Flutter, Dart, React Native, Next.js, Firebase, Supabase, Cloudinary, Postman, GoDaddy"/>
-</div>
-
-<img src="./assets/divider.svg" width="100%"/>
-
-## 🚀 Featured Projects
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🏥 Restore Health Services
-**Healthcare Marketplace**
 
-Medicines, blood tests, doctor consultation and health services in one app.
+Order medicine, book blood tests and consult a doctor in one app.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_API-7C3AED?style=flat-square)
+`Flutter` `Firebase` `REST APIs`
 
 </td>
 <td width="50%" valign="top">
 
-### 🚗 Sampark
-**QR Vehicle Communication**
+### 🚘 Sampark
 
-Contact any vehicle owner by scanning a QR, without sharing personal numbers.
+Scan a vehicle’s QR code to reach its owner while keeping both phone numbers private.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+`Flutter` `Supabase` `Firebase`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
-### 🛣️ RoadPulse
-**Smart Road Safety Platform**
+### 📍 RoadPulse
 
-Report and track potholes, speed breakers and road hazards on a live map.
+Report potholes, speed bumps and other hazards, then track them on a live map.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
-![Dashboard](https://img.shields.io/badge/Dashboard-F472B6?style=flat-square)
+`Flutter` `Google Maps` `Dashboard`
 
 </td>
-<td width="50%" valign="top">
+<td valign="top">
 
 ### 🧠 BrainBoost
-**Offline Education App**
 
-Offline lessons and MCQ practice for students, no internet needed.
+Study lessons and practise multiple-choice questions offline, even without a signal.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Offline](https://img.shields.io/badge/Offline_First-F59E0B?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top" align="center">
-
-### 🔗 TapLatch — Open-Source Flutter Package
-Prevents accidental double-taps, with loading, success and cooldown states.
-
-<a href="https://pub.dev/packages/taplatch"><img src="https://img.shields.io/pub/v/taplatch?style=for-the-badge&logo=dart&color=7C3AED&label=pub.dev"/></a>
-<a href="https://pub.dev/packages/taplatch"><img src="https://img.shields.io/pub/likes/taplatch?style=for-the-badge&color=F472B6"/></a>
+`Flutter` `Dart` `Offline storage`
 
 </td>
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%"/>
+### [TapLatch ↗](https://pub.dev/packages/taplatch) · Open-source Flutter package
 
-## 🧊 3D Contribution City
+A second tap on a submit button can send the same request twice. TapLatch blocks repeat taps and gives users feedback with loading, success and cooldown states.
 
-<div align="center">
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
-</div>
+[![pub.dev version](https://img.shields.io/pub/v/taplatch?color=cbff70&labelColor=151e30&style=flat-square)](https://pub.dev/packages/taplatch)
 
-<img src="./assets/divider.svg" width="100%"/>
+## How I ship
 
-## 📊 GitHub Stats
+| Stage | Tools |
+| --- | --- |
+| Build mobile and web interfaces | Flutter, Dart, React Native, Next.js |
+| Connect data and media | Firebase, Supabase, Cloud Functions, Cloudinary |
+| Integrate and test | REST APIs, third-party services, Postman |
+| Deploy and publish | Firebase Hosting, GoDaddy domains, Google Play, App Store |
 
-<div align="center">
+## GitHub activity
 
-<img src="https://github-readme-stats.vercel.app/api?username=thesarfaraj9794&show_icons=true&hide_border=true&bg_color=0B0320&title_color=F472B6&icon_color=A78BFA&text_color=E9D5FF&ring_color=FBBF24&rank_icon=github" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thesarfaraj9794&layout=compact&hide_border=true&bg_color=0B0320&title_color=F472B6&text_color=E9D5FF" height="170"/>
+[![Contribution streak and daily counts for the last 14 days](./assets/activity.svg)](https://github.com/thesarfaraj9794?tab=overview)
 
-<img src="https://streak-stats.demolab.com?user=thesarfaraj9794&hide_border=true&background=0B0320&ring=F472B6&fire=FBBF24&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F472B6&sideLabels=C4B5FD&dates=A1A1C2&stroke=2E1065&v=2" width="70%"/>
+Daily counts combine the GitHub API with [calendar entries I verified](./scripts/confirmed-days.json). The current streak includes yesterday while today is still open.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thesarfaraj9794&bg_color=0B0320&color=C4B5FD&line=F472B6&point=FBBF24&area=true&area_color=7C3AED&hide_border=true&radius=12" width="100%"/>
+<details>
+<summary><b>Explore my 3D contribution city, stats and snake</b></summary>
 
-</div>
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution city" />
 
-## 🐍 Contribution Snake
-
-<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=thesarfaraj9794&show_icons=true&hide_border=true&bg_color=0c1420&title_color=cbff70&icon_color=A78BFA&text_color=E9D5FF&ring_color=b9a4ff&rank_icon=github" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thesarfaraj9794&layout=compact&hide_border=true&bg_color=0c1420&title_color=cbff70&text_color=E9D5FF" height="170"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=thesarfaraj9794&bg_color=0c1420&color=C4B5FD&line=cbff70&point=b9a4ff&area=true&area_color=7C3AED&hide_border=true&radius=12" width="100%"/>
 <img src="https://raw.githubusercontent.com/thesarfaraj9794/thesarfaraj9794/output/github-snake-dark.svg" width="100%" alt="snake eating contributions"/>
-</div>
 
-<img src="./assets/divider.svg" width="100%"/>
+</details>
 
-<div align="center">
+## Let's build something together
 
-### 🤝 Let's build something together
+I'm open to freelance apps, startup MVPs and full-time roles.
 
-Freelance app, startup MVP or full-time role — I'm ready.
-
-<a href="mailto:sarfarajbabu748@gmail.com"><img src="https://img.shields.io/badge/sarfarajbabu748@gmail.com-0B0320?style=for-the-badge&logo=gmail&logoColor=F472B6"/></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:F472B6,50:7C3AED,100:0B0320&section=footer&animation=twinkling" width="100%"/>
-
-</div>
+[**sarfarajbabu748@gmail.com**](mailto:sarfarajbabu748@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sarfaraj-alam-536b51291/)
