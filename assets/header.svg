@@ -67,6 +67,7 @@
   <g clip-path="url(#frame)">
     <rect width="1200" height="400" fill="url(#sky)"/>
 
+    <!-- stars -->
     <g fill="#EDE9FE">
       <circle class="star" cx="40" cy="30" r="1.5"/>
       <circle class="star" cx="150" cy="70" r="1.1" style="animation-delay:.6s"/>
@@ -81,6 +82,7 @@
       <circle class="star" cx="1080" cy="190" r="1" style="animation-delay:2.6s"/>
     </g>
 
+    <!-- retro sun -->
     <circle cx="930" cy="200" r="190" fill="url(#glow)"/>
     <g clip-path="url(#sunclip)">
       <rect x="820" y="90" width="220" height="220" fill="url(#sun)"/>
@@ -92,6 +94,7 @@
       </g>
     </g>
 
+    <!-- 3D perspective floor -->
     <rect x="0" y="270" width="1200" height="130" fill="#0B0320"/>
     <g clip-path="url(#ground)" stroke="url(#floor)" stroke-width="1.4" fill="none">
       <g class="grid">
@@ -121,16 +124,20 @@
     <rect x="0" y="270" width="1200" height="130" fill="url(#fade)"/>
     <line x1="0" y1="270" x2="1200" y2="270" stroke="#F472B6" stroke-width="2" opacity="0.8"/>
 
-    <ellipse class="shadow" cx="930" cy="318" rx="70" ry="12" fill="#000"/>
+    <!-- cube shadow -->
+    <ellipse class="shadow" cx="930" cy="318" rx="70" ry="12" fill="#000" />
 
+    <!-- tilted orbit ring (back half) -->
     <path d="M820 205 A110 30 0 0 1 1040 205" fill="none" stroke="#FBBF24" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="6 6"/>
 
+    <!-- 3D isometric cube -->
     <g class="bob">
       <polygon points="930,140 990,175 930,210 870,175" fill="url(#top)"/>
       <polygon points="870,175 930,210 930,280 870,245" fill="url(#left)"/>
       <polygon points="990,175 930,210 930,280 990,245" fill="url(#right)"/>
       <polyline points="870,175 930,140 990,175" fill="none" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5"/>
       <line x1="930" y1="210" x2="930" y2="280" stroke="#FFFFFF" stroke-opacity="0.35"/>
+      <!-- logo on cube faces -->
       <text x="900" y="236" class="mono" font-size="20" font-weight="700" fill="#EDE9FE" transform="matrix(1 0.583 0 1 0 -524.7)" opacity="0.9">&lt;/&gt;</text>
       <circle cx="958" cy="230" r="9" fill="none" stroke="#FCE7F3" stroke-width="2"><animate attributeName="r" values="7;11;7" dur="2s" repeatCount="indefinite"/></circle>
       <polygon points="930,158 958,175 930,192 902,175" fill="#FFFFFF" opacity="0.15">
@@ -138,11 +145,13 @@
       </polygon>
     </g>
 
+    <!-- tilted orbit ring (front half) + moving planet -->
     <path d="M820 205 A110 30 0 0 0 1040 205" fill="none" stroke="#FBBF24" stroke-opacity="0.9" stroke-width="2"/>
     <circle r="7" fill="#FBBF24">
       <animateMotion dur="6s" repeatCount="indefinite" path="M1040 205 A110 30 0 0 1 820 205 A110 30 0 0 1 1040 205"/>
     </circle>
 
+    <!-- floating 3D tech chips -->
     <g class="sans" font-size="13" font-weight="700">
       <g transform="translate(700 110)"><g class="bob2">
         <rect x="5" y="5" width="96" height="30" rx="9" fill="#2E1065"/>
@@ -171,10 +180,12 @@
       </g></g>
     </g>
 
+    <!-- left text -->
     <g class="rise" style="animation-delay:.1s">
       <text x="70" y="92" class="mono" font-size="20" fill="#F472B6">&gt; hello world, I'm<tspan class="blink" fill="#FBBF24"> _</tspan></text>
     </g>
     <g class="rise" style="animation-delay:.4s">
+      <!-- 3D extruded name -->
       <g class="sans" font-size="64" font-weight="900" letter-spacing="2">
         <text x="76" y="174" fill="#2E1065">SARFARAZ ALAM</text>
         <text x="74" y="172" fill="#3B0F6E">SARFARAZ ALAM</text>
