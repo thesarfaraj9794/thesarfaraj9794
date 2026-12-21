@@ -1,0 +1,9 @@
+GSAP 3.13.0 by GreenSock.
+Copyright 2025 GreenSock. All rights reserved.
+
+Included unmodified as a runtime dependency for this portfolio and its animation
+renderer. It is not part of the original profile artwork or any license applied
+to that artwork.
+
+Source: https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js
+License: https://gsap.com/standard-license/
