@@ -1,0 +1,7 @@
+{
+  "name": "sarfaraz-teal-profile",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"build:cards":"node scripts/build-cards.cjs","build:hero":"node scripts/render-hero.cjs","build":"npm run build:cards && npm run build:hero"},
+  "devDependencies": {"sharp":"^0.34.5"}
+}

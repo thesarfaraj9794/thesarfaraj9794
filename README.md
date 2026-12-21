@@ -1,78 +1,60 @@
-<img src="./assets/hero.svg" width="100%" alt="Sarfaraz Alam, software engineer for mobile and web. An isometric town built from four of his apps: a clinic, a QR-tagged car, a road hazard map and a quiz on a stack of books." />
+<!-- Sarfaraz Alam | Teal 3D profile -->
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/hero.svg" />
+    <img src="./assets/banners/hero.gif" width="100%" alt="Sarfaraz Alam — Cross-Platform App Developer for Android, iOS and Web. Open to work and freelance." />
+  </picture>
+</p>
 
 <p align="center">
-  <a href="mailto:sarfarajbabu748@gmail.com"><b>Email</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/sarfaraj-alam-536b51291/"><b>LinkedIn</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://pub.dev/packages/taplatch"><b>pub.dev</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="mailto:sarfarajbabu748@gmail.com"><b>Email</b></a> ·
+  <a href="https://www.linkedin.com/in/sarfaraj-alam-536b51291/"><b>LinkedIn</b></a> ·
+  <a href="https://github.com/thesarfaraj9794"><b>GitHub</b></a> ·
+  <a href="https://pub.dev/packages/taplatch"><b>pub.dev</b></a> ·
   <a href="./index.html"><b>Portfolio source</b></a>
 </p>
 
-I build Android, iOS and web products with Flutter, React Native and Next.js, and I stay with them from the first screen to the store listing. Each building in the town above is an app I've worked on. I'm based in India and open to full-time and freelance work.
+I’m **Sarfaraz Alam**, a cross-platform developer based in India. I build Android, iOS and web apps with Flutter, React Native and Next.js, from interface design to backend integration and delivery.
 
-## Products
+## GitHub Activity
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="./assets/restore.svg" width="100%" alt="Isometric clinic with a medical cross on its roof" />
+<p align="center">
+  <img src="./assets/activity/overview.svg" width="100%" alt="Current contribution streak, longest streak, total contributions and commits for the selected rolling year. Numbers load after the first GitHub workflow sync." />
+</p>
+<p align="center">
+  <img src="./assets/activity/calendar.svg" width="55%" alt="GitHub contribution calendar" />
+  <img src="./assets/activity/city.svg" width="42%" alt="3D contribution city, where building height represents monthly contribution totals" />
+</p>
+<p align="center">
+  <img src="./assets/activity/commits.svg" width="49%" alt="Monthly GitHub commit chart" />
+  <img src="./assets/activity/snake.gif" width="49%" alt="Animated snake moving over contribution calendar cells" />
+</p>
 
-### Restore Health Services
+<sub>Automatically generated from GitHub's contribution calendar and commit totals. Activity visible to the workflow token is included. Current streak allows yesterday when today has no contributions yet; longest streak is within the rolling 365-day calendar. Monthly charts include the current partial month.</sub>
 
-Order medicine, book a blood test or consult a doctor, all from one app.
+## Tech Stack
 
-**The engineering problem:** three different healthcare journeys that have to feel like one product.
+<img src="./assets/stack/tech-stack.svg" width="100%" alt="Flutter, Dart, React Native, Next.js, Firebase, Supabase and REST APIs" />
 
-`Flutter` `Firebase` `REST APIs`
+<sub>Also: Cloud Functions · Cloudinary · Offline storage · Postman · Firebase Hosting · Google Play · App Store</sub>
 
-</td>
-<td width="50%" valign="top">
-<img src="./assets/sampark.svg" width="100%" alt="Phone scanning the QR code on a parked car" />
+## Featured Projects
 
-### Sampark
+<img src="./assets/projects/restore.webp" width="100%" alt="Restore Health Services — order medicine, book a blood test or consult a doctor in a cohesive Flutter app. Flutter, Firebase, REST APIs. Concept illustration." />
 
-Scan the QR code on a vehicle to reach its owner.
+<img src="./assets/projects/sampark.webp" width="100%" alt="Sampark — scan a vehicle QR code to reach its owner without exposing either person's phone number. Flutter, Supabase, Firebase. Concept illustration." />
 
-**The engineering problem:** connecting two strangers while neither one sees the other's phone number.
+<img src="./assets/projects/roadpulse.webp" width="100%" alt="RoadPulse — report potholes, speed bumps and hazards on a live map. Flutter, Google Maps, Dashboard. Concept illustration." />
 
-`Flutter` `Supabase` `Firebase`
+<img src="./assets/projects/brainboost.webp" width="100%" alt="BrainBoost — study lessons and practise multiple-choice questions offline. Flutter, Dart, Offline storage. Concept illustration." />
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="./assets/roadpulse.svg" width="100%" alt="Map with pins marking road hazards" />
+## Open Source Package
 
-### RoadPulse
+<a href="https://pub.dev/packages/taplatch">
+  <img src="./assets/package/taplatch.webp" width="100%" alt="TapLatch Flutter package: async button protection, loading, cooldown and error handling. Repeat taps are ignored while the callback runs." />
+</a>
 
-Report potholes, speed bumps and other hazards, then track them on a live map.
-
-**The engineering problem:** turning reports from the road into a map and dashboard people can act on.
-
-`Flutter` `Google Maps` `Dashboard`
-
-</td>
-<td width="50%" valign="top">
-<img src="./assets/brainboost.svg" width="100%" alt="Quiz on a phone standing on a stack of books" />
-
-### BrainBoost
-
-Study lessons and practise multiple-choice questions.
-
-**The engineering problem:** the whole study session has to work without a signal.
-
-`Flutter` `Dart` `Offline storage`
-
-</td>
-</tr>
-</table>
-
-## Open source: TapLatch
-
-<img src="./assets/taplatch.svg" width="100%" alt="A double tap on a plain button sends two requests. With TapLatch, the second tap is blocked and one request reaches the server." />
-
-People double-tap submit buttons, and each extra tap can become a second booking. [TapLatch](https://pub.dev/packages/taplatch) is a Flutter button that ignores repeat taps while its async callback runs, then shows loading, success and cooldown states.
-
-[![pub.dev version](https://img.shields.io/pub/v/taplatch?color=8fc33f&labelColor=0c1420&style=flat-square)](https://pub.dev/packages/taplatch)
+[![TapLatch version on pub.dev](https://img.shields.io/pub/v/taplatch?label=pub.dev&style=flat-square&color=09c6a4&labelColor=082f39)](https://pub.dev/packages/taplatch)
 
 ```dart
 TapLatchButton(
@@ -80,37 +62,21 @@ TapLatchButton(
   loadingLabel: 'Booking...',
   cooldown: const Duration(seconds: 2),
   onPressed: () async {
-    await bookingService.book(); // runs once, even on a double tap
+    await bookingService.book();
   },
 )
 ```
 
-**Where it stops:** the latch protects one button on one device. Bookings, orders and payments still need idempotency on the server, because retries and second devices never touch the button.
+**Important:** TapLatch protects one widget's async callback; server-side idempotency is still required for retries, concurrent devices, bookings and payments.
 
-## How I build
+## Work & Contact
 
-<img src="./assets/stack.svg" width="100%" alt="Four stacked layers: interface, services, data and delivery" />
+<a href="mailto:sarfarajbabu748@gmail.com">
+  <img src="./assets/contact/contact.webp" width="100%" alt="Work and contact. Available for full-time roles, freelance apps and collaboration. Email: sarfarajbabu748@gmail.com. GitHub: thesarfaraj9794." />
+</a>
 
-| Layer | Tools |
-| :-- | :-- |
-| **Interface** | Flutter, Dart, React Native, Next.js |
-| **Services** | REST APIs, Cloud Functions, third-party integrations |
-| **Data** | Firebase, Supabase, Cloudinary, offline storage |
-| **Delivery** | Postman, Firebase Hosting, Google Play, App Store |
-
-## Activity
-
-<img src="./assets/activity.svg" width="100%" alt="Current streak, best streak, yearly contributions and daily counts for the last 14 days" />
-
-<sub>Counts come from the GitHub API plus <a href="./scripts/confirmed-days.json">calendar entries I verified</a>. The streak includes yesterday while today is still open.</sub>
-
-<details>
-<summary><b>See the year as a 3D city</b></summary>
-<br />
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="A year of GitHub contributions drawn as a 3D city" />
-<img src="https://raw.githubusercontent.com/thesarfaraj9794/thesarfaraj9794/output/github-snake-dark.svg" width="100%" alt="Snake moving through the contribution calendar" />
-</details>
-
-## Work with me
-
-I'm looking for full-time roles, freelance apps and startup MVPs. Tell me what you're building at [**sarfarajbabu748@gmail.com**](mailto:sarfarajbabu748@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/sarfaraj-alam-536b51291/).
+<p align="center">
+  <a href="mailto:sarfarajbabu748@gmail.com"><b>sarfarajbabu748@gmail.com</b></a> ·
+  <a href="https://www.linkedin.com/in/sarfaraj-alam-536b51291/">LinkedIn</a> ·
+  <a href="https://github.com/thesarfaraj9794">@thesarfaraj9794</a>
+</p>
