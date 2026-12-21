@@ -1,52 +1,64 @@
-<img src="./assets/hero.svg" width="100%" alt="Sarfaraz Alam — Cross-platform app developer for Android, iOS and the web. Available for work." />
+<img src="./assets/hero.svg" width="100%" alt="Sarfaraz Alam, software engineer for mobile and web. An isometric town built from four of his apps: a clinic, a QR-tagged car, a road hazard map and a quiz on a stack of books." />
 
 <p align="center">
-  <a href="mailto:sarfarajbabu748@gmail.com"><b>Email me</b></a> ·
-  <a href="https://www.linkedin.com/in/sarfaraj-alam-536b51291/">LinkedIn</a> ·
-  <a href="https://pub.dev/packages/taplatch">TapLatch on pub.dev</a> ·
-  <a href="./docs/">3D portfolio source</a>
+  <a href="mailto:sarfarajbabu748@gmail.com"><b>Email</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/sarfaraj-alam-536b51291/"><b>LinkedIn</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://pub.dev/packages/taplatch"><b>pub.dev</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="./index.html"><b>Portfolio source</b></a>
 </p>
 
-I'm **Sarfaraz**, an app developer based in India. I build mobile and web products, from offline study tools to healthcare marketplaces. I work on the interface, connect the APIs, test the flows and ship the app.
+I build Android, iOS and web products with Flutter, React Native and Next.js, and I stay with them from the first screen to the store listing. Each building in the town above is an app I've worked on. I'm based in India and open to full-time and freelance work.
 
-## Selected work
+## Products
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<img src="./assets/restore.svg" width="100%" alt="Isometric clinic with a medical cross on its roof" />
 
-### 🏥 Restore Health Services
+### Restore Health Services
 
-Order medicine, book blood tests and consult a doctor in one app.
+Order medicine, book a blood test or consult a doctor, all from one app.
+
+**The engineering problem:** three different healthcare journeys that have to feel like one product.
 
 `Flutter` `Firebase` `REST APIs`
 
 </td>
 <td width="50%" valign="top">
+<img src="./assets/sampark.svg" width="100%" alt="Phone scanning the QR code on a parked car" />
 
-### 🚘 Sampark
+### Sampark
 
-Scan a vehicle’s QR code to reach its owner while keeping both phone numbers private.
+Scan the QR code on a vehicle to reach its owner.
+
+**The engineering problem:** connecting two strangers while neither one sees the other's phone number.
 
 `Flutter` `Supabase` `Firebase`
 
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
+<img src="./assets/roadpulse.svg" width="100%" alt="Map with pins marking road hazards" />
 
-### 📍 RoadPulse
+### RoadPulse
 
 Report potholes, speed bumps and other hazards, then track them on a live map.
+
+**The engineering problem:** turning reports from the road into a map and dashboard people can act on.
 
 `Flutter` `Google Maps` `Dashboard`
 
 </td>
-<td valign="top">
+<td width="50%" valign="top">
+<img src="./assets/brainboost.svg" width="100%" alt="Quiz on a phone standing on a stack of books" />
 
-### 🧠 BrainBoost
+### BrainBoost
 
-Study lessons and practise multiple-choice questions offline, even without a signal.
+Study lessons and practise multiple-choice questions.
+
+**The engineering problem:** the whole study session has to work without a signal.
 
 `Flutter` `Dart` `Offline storage`
 
@@ -54,41 +66,51 @@ Study lessons and practise multiple-choice questions offline, even without a sig
 </tr>
 </table>
 
-### [TapLatch ↗](https://pub.dev/packages/taplatch) · Open-source Flutter package
+## Open source: TapLatch
 
-A second tap on a submit button can send the same request twice. TapLatch blocks repeat taps and gives users feedback with loading, success and cooldown states.
+<img src="./assets/taplatch.svg" width="100%" alt="A double tap on a plain button sends two requests. With TapLatch, the second tap is blocked and one request reaches the server." />
 
-[![pub.dev version](https://img.shields.io/pub/v/taplatch?color=cbff70&labelColor=151e30&style=flat-square)](https://pub.dev/packages/taplatch)
+People double-tap submit buttons, and each extra tap can become a second booking. [TapLatch](https://pub.dev/packages/taplatch) is a Flutter button that ignores repeat taps while its async callback runs, then shows loading, success and cooldown states.
 
-## How I ship
+[![pub.dev version](https://img.shields.io/pub/v/taplatch?color=8fc33f&labelColor=0c1420&style=flat-square)](https://pub.dev/packages/taplatch)
 
-| Stage | Tools |
-| --- | --- |
-| Build mobile and web interfaces | Flutter, Dart, React Native, Next.js |
-| Connect data and media | Firebase, Supabase, Cloud Functions, Cloudinary |
-| Integrate and test | REST APIs, third-party services, Postman |
-| Deploy and publish | Firebase Hosting, GoDaddy domains, Google Play, App Store |
+```dart
+TapLatchButton(
+  label: 'Book now',
+  loadingLabel: 'Booking...',
+  cooldown: const Duration(seconds: 2),
+  onPressed: () async {
+    await bookingService.book(); // runs once, even on a double tap
+  },
+)
+```
 
-## GitHub activity
+**Where it stops:** the latch protects one button on one device. Bookings, orders and payments still need idempotency on the server, because retries and second devices never touch the button.
 
-[![Contribution streak and daily counts for the last 14 days](./assets/activity.svg)](https://github.com/thesarfaraj9794?tab=overview)
+## How I build
 
-Daily counts combine the GitHub API with [calendar entries I verified](./scripts/confirmed-days.json). The current streak includes yesterday while today is still open.
+<img src="./assets/stack.svg" width="100%" alt="Four stacked layers: interface, services, data and delivery" />
+
+| Layer | Tools |
+| :-- | :-- |
+| **Interface** | Flutter, Dart, React Native, Next.js |
+| **Services** | REST APIs, Cloud Functions, third-party integrations |
+| **Data** | Firebase, Supabase, Cloudinary, offline storage |
+| **Delivery** | Postman, Firebase Hosting, Google Play, App Store |
+
+## Activity
+
+<img src="./assets/activity.svg" width="100%" alt="Current streak, best streak, yearly contributions and daily counts for the last 14 days" />
+
+<sub>Counts come from the GitHub API plus <a href="./scripts/confirmed-days.json">calendar entries I verified</a>. The streak includes yesterday while today is still open.</sub>
 
 <details>
-<summary><b>Explore my 3D contribution city, stats and snake</b></summary>
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution city" />
-
-<img src="https://github-readme-stats.vercel.app/api?username=thesarfaraj9794&show_icons=true&hide_border=true&bg_color=0c1420&title_color=cbff70&icon_color=A78BFA&text_color=E9D5FF&ring_color=b9a4ff&rank_icon=github" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thesarfaraj9794&layout=compact&hide_border=true&bg_color=0c1420&title_color=cbff70&text_color=E9D5FF" height="170"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thesarfaraj9794&bg_color=0c1420&color=C4B5FD&line=cbff70&point=b9a4ff&area=true&area_color=7C3AED&hide_border=true&radius=12" width="100%"/>
-<img src="https://raw.githubusercontent.com/thesarfaraj9794/thesarfaraj9794/output/github-snake-dark.svg" width="100%" alt="snake eating contributions"/>
-
+<summary><b>See the year as a 3D city</b></summary>
+<br />
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="A year of GitHub contributions drawn as a 3D city" />
+<img src="https://raw.githubusercontent.com/thesarfaraj9794/thesarfaraj9794/output/github-snake-dark.svg" width="100%" alt="Snake moving through the contribution calendar" />
 </details>
 
-## Let's build something together
+## Work with me
 
-I'm open to freelance apps, startup MVPs and full-time roles.
-
-[**sarfarajbabu748@gmail.com**](mailto:sarfarajbabu748@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sarfaraj-alam-536b51291/)
+I'm looking for full-time roles, freelance apps and startup MVPs. Tell me what you're building at [**sarfarajbabu748@gmail.com**](mailto:sarfarajbabu748@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/sarfaraj-alam-536b51291/).
