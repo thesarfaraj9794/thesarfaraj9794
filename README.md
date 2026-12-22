@@ -1,4 +1,4 @@
-<!-- Sarfaraz Alam | Teal 3D profile -->
+<!-- Sarfaraj Alam | Teal 3D profile -->
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banners/hero.svg" />
@@ -14,7 +14,7 @@
   <a href="./index.html"><b>Portfolio source</b></a>
 </p>
 
-I’m **Sarfaraz Alam**, a cross-platform developer based in India. I build Android, iOS and web apps with Flutter, React Native and Next.js, from interface design to backend integration and delivery.
+I’m **Sarfaraj Alam**, a cross-platform developer based in India. I build Android, iOS and web apps with Flutter, React Native and Next.js, from interface design to backend integration and delivery.
 
 ## GitHub Activity
 
